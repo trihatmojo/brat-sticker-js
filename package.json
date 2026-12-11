@@ -1,0 +1,16 @@
+{
+  "name": "brat-sticker-js",
+  "version": "1.0.0",
+  "description": "Lightweight zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["brat", "sticker", "webp", "animated-webp", "sharp", "whatsapp-bot"],
+  "author": "Bagas Trihat (@trihatmojo)",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
